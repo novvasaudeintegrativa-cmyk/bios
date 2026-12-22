@@ -1,3 +1,10 @@
 # Arquivos locais (mídia, leads, referências) e config do editor: não vão para o repositório
 _arquivos-locais/
 .claude/
+
+# Chaves e segredos: nunca vão para o repositório
+.env
+**/.env
+
+# Projeto separado, com repositório próprio (biosmantadeleds)
+BiosMantadeLeds/
